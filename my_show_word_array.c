@@ -59,7 +59,3 @@ int my_show_word_array(char *const *tab)
     }
     return 0;
 }
-
-int main(void)
-{
-}
