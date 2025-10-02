@@ -8,19 +8,6 @@
 #include <unistd.h>
 #include <stdlib.h>
 
-static void my_putchar99(char c)
-{
-    write(1, &c, 1);
-}
-
-static int my_putstr(char const *str)
-{
-    for (int i = 0; str[i] != '\0'; i++){
-        my_putchar99(str[i]);
-    }
-    return (0);
-}
-
 static int my_strlen18(char const *str)
 {
     int i = 0;
